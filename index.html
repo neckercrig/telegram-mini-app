@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Christopreneur Academy</title>
+
+  <!-- Telegram WebApp SDK -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- WELCOME SCREEN -->
+  <div id="welcome-screen" class="screen active">
+    <div class="noise-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <div class="welcome-content">
+      <div class="badge">Kingdom Learning</div>
+      <h1 class="brand-title">Christopreneur<br /><span>Academy</span></h1>
+      <p class="brand-sub">Business. Faith. Excellence.</p>
+      <p class="welcome-desc">
+        Three transformational lessons to align your entrepreneurial calling with kingdom principles.
+      </p>
+      <button class="cta-btn" id="enter-btn">
+        <span>Enter Academy</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <p class="user-greeting" id="user-greeting"></p>
+    </div>
+  </div>
+
+  <!-- LESSONS SCREEN -->
+  <div id="lessons-screen" class="screen">
+    <div class="noise-overlay"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <div class="lessons-header">
+      <button class="back-btn" id="back-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      </button>
+      <h2 class="screen-title">Your Lessons</h2>
+      <div class="progress-ring">
+        <svg viewBox="0 0 36 36" class="ring-svg">
+          <circle class="ring-bg" cx="18" cy="18" r="15.9"/>
+          <circle class="ring-fill" id="progress-circle" cx="18" cy="18" r="15.9"/>
+        </svg>
+        <span id="progress-label">0/3</span>
+      </div>
+    </div>
+
+    <div class="lessons-list" id="lessons-list">
+      <!-- Lesson cards injected by JS -->
+    </div>
+
+    <div class="unlock-note">
+      Unlock lessons to access full curriculum
+    </div>
+  </div>
+
+  <!-- LESSON DETAIL SCREEN -->
+  <div id="detail-screen" class="screen">
+    <div class="noise-overlay"></div>
+    <div class="detail-inner" id="detail-inner">
+      <!-- Content injected by JS -->
+    </div>
+  </div>
+
+  <!-- PAYMENT MODAL -->
+  <div id="payment-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-glow"></div>
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-icon">🔐</div>
+      <h3 class="modal-title" id="modal-lesson-title">Unlock Lesson</h3>
+      <p class="modal-desc" id="modal-lesson-desc">Get lifetime access to this lesson.</p>
+      <div class="modal-price" id="modal-price">$9.99</div>
+      <button class="pay-btn" id="pay-btn">
+        <span>Pay via Telegram</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <p class="modal-note">Powered by Telegram Payments · Secure</p>
+    </div>
+  </div>
+
+  <!-- SUCCESS TOAST -->
+  <div id="toast" class="toast hidden">
+    <span class="toast-icon">✅</span>
+    <span id="toast-msg">Lesson unlocked!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
